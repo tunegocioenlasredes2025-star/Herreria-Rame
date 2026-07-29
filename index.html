@@ -238,15 +238,6 @@ header.scrolled{
   background:rgba(255,255,255,.03);backdrop-filter:blur(6px);
 }
 .chip svg{width:16px;height:16px;color:var(--rojo)}
-.scroll-hint{
-  position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;
-  display:flex;flex-direction:column;align-items:center;gap:7px;color:var(--txt-3);font-size:.72rem;
-  letter-spacing:.2em;text-transform:uppercase;font-family:var(--font-d);
-}
-.scroll-hint span{width:26px;height:42px;border:1.5px solid var(--line-2);border-radius:100px;position:relative}
-.scroll-hint span::after{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:4px;height:8px;border-radius:100px;background:var(--rojo);animation:scrolldot 1.8s infinite}
-@keyframes scrolldot{0%{opacity:0;top:8px}40%{opacity:1}80%{opacity:0;top:22px}100%{opacity:0}}
-
 /* ---------- Marquee ---------- */
 .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2);padding:0;overflow:hidden;position:relative}
 .marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none}
@@ -479,8 +470,8 @@ footer .col a:hover{color:var(--rojo)}
   .step::after{display:none!important}
   .benefits{grid-template-columns:1fr}
   .gallery{columns:1}
-  .hero-cta .btn{flex:1;min-width:0}
-  .hero-cta{width:100%}
+  .hero-cta{width:100%;flex-direction:column;align-items:stretch}
+  .hero-cta .btn{width:100%}
   .foot-grid{grid-template-columns:1fr;gap:32px}
   .wa-float .lbl{display:none}
   .btn{--pad:14px 22px}
@@ -548,7 +539,6 @@ footer .col a:hover{color:var(--rojo)}
       </div>
     </div>
   </div>
-  <div class="scroll-hint"><span></span>Scroll</div>
 </section>
 
 <!-- ============ MARQUEE ============ -->
